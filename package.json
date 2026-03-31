@@ -1,0 +1,29 @@
+{
+  "name": "openclaw-skill-exporter",
+  "version": "1.0.0",
+  "description": "OpenClaw技能打包、转移和分享工具",
+  "main": "skill-exporter.js",
+  "bin": {
+    "openclaw-skill": "./skill-exporter.js",
+    "claw-skill": "./skill-exporter.js"
+  },
+  "scripts": {
+    "start": "node skill-exporter.js",
+    "install": "node skill-exporter.js list"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "exporter",
+    "backup",
+    "share"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "dependencies": {
+    "tar": "^6.2.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
